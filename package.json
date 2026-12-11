@@ -1,0 +1,19 @@
+{
+  "name": "lut",
+  "productName": "LUT",
+  "version": "1.0.0",
+  "description": "A local photo color workspace for creating PNG lookup tables",
+  "main": "main.cjs",
+  "private": true,
+  "author": "LUT",
+  "scripts": {
+    "start": "electron .",
+    "package": "node scripts/package.cjs",
+    "package:win": "node scripts/package.cjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "electron": "45.5.0",
+    "@electron/packager": "20.3.0"
+  }
+}
