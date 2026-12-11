@@ -26,13 +26,14 @@ The current v1.0.0 Windows release uses the previously built and launched packag
 
 ## macOS status
 
-Do not redistribute the earlier experimental Mac ZIPs. App-bundle changes invalidate existing signatures, and the reported damaged-app issue has not been resolved in this release. A future Mac release must be built on macOS, signed consistently after all bundle changes, checked with `codesign --verify --deep --strict`, and tested by opening a photo and exporting a LUT on a real Mac. Ad-hoc signing is not Apple notarization.
+The release includes the original Apple Silicon and Intel ZIP archives, unchanged. The maintainer reports that the existing app runs successfully on their Mac. This publication does not rebuild, re-sign, or modify either archive. Independent execution and signature verification for both architectures have not been performed, and Apple notarization is not claimed. The packaging command above currently targets Windows only.
 
 ## Release procedure
 
 1. Run the source tests and launch the packaged app.
 2. Confirm local photo import, comparison, and 1024 × 32 LUT export.
-3. Attach the Windows ZIP, neutral LUT example, and SHA-256 checksums to a GitHub release.
+3. Attach the Windows ZIP, original Mac ZIPs, neutral LUT example, and SHA-256 checksums to a GitHub release.
 4. Keep dependency directories, user preferences, API keys, and application-data folders out of Git.
 
 The CI workflow runs the color/LUT tests and syntax checks on pushes and pull requests. Publishing a release is a separate explicit operation.
+
